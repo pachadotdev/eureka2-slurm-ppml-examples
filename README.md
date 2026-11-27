@@ -12,9 +12,31 @@ the datasets, fitting models, and creating output tables.
 | 2. models | `02-models.R` | `models/mymodel.rds` |
 | 3. results | `03-output.R` | `output/mytable.tex |
 
+## Local
+
+Connect to the VPN
+
+```bash
+sudo openconnect --protocol=gp --usergroup=gateway vpn.surrey.ac.uk
+```
+
+Transfer the files
+
+```
+rsync -av --update ~/Documents/eureka2-slurm-ppml-examples mv00622@eureka2.surrey.ac.uk:~/eureka2-slurm-ppml-examples
+```
+
 ## Eureka2 (Slurm)
 
 Each step skips if its output exists; `CV_FORCE=1` redoes it. Settings are in `R/config.R`
+
+Login to the cluster
+
+```bash
+ssh me@eureka2.surrey.ac.uk
+```
+
+Then proceed from the SSH session
 
 ```bash
 module load GCC/13.3.0
