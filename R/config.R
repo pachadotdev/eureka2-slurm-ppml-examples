@@ -1,1 +1,1 @@
-FORCE <- Sys.getenv("CV_FORCE", "0") == "1"
+FORCE <- Sys.getenv("CV_FORCE", FALSE) == TRUE
