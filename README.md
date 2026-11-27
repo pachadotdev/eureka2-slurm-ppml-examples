@@ -10,7 +10,7 @@ the datasets, fitting models, and creating output tables.
 |---|---|---|
 | 1. download | `01-download.R` | `data/cudata.rds` |
 | 2. models | `02-models.R` | `models/mymodel.rds` |
-| 3. results | `03-output.R` | `output/mytable.tex |
+| 3. results | `03-output.R` | `output/mytable.tex` |
 
 ## Local
 
